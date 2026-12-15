@@ -1,0 +1,18 @@
+{
+ "project": {"id":"PRJ-001","nama":"Pengembangan SIM Puskesmas Digital","deskripsi":"Pembangunan sistem informasi pendaftaran, rekam kunjungan, jadwal, dan pelaporan Puskesmas berbasis web.","mulai":"2026-12-07","target":32,"satuan":"hari"},
+ "activities":[
+  {"id":"A","nama":"Analisis kebutuhan Puskesmas","pred":"","dur":3,"a":2,"m":3,"b":5},
+  {"id":"B","nama":"Perancangan database","pred":"A","dur":3,"a":2,"m":3,"b":4},
+  {"id":"C","nama":"Desain UI/UX","pred":"A","dur":4,"a":3,"m":4,"b":7},
+  {"id":"D","nama":"Penyiapan server & lingkungan","pred":"A","dur":2,"a":1,"m":2,"b":3},
+  {"id":"E","nama":"Modul autentikasi & hak akses","pred":"B,D","dur":4,"a":3,"m":4,"b":6},
+  {"id":"F","nama":"Modul data pasien","pred":"B,C","dur":6,"a":4,"m":6,"b":10},
+  {"id":"G","nama":"Modul jadwal & antrean","pred":"B,C","dur":5,"a":4,"m":5,"b":8},
+  {"id":"H","nama":"Modul laporan & dashboard","pred":"F,G","dur":5,"a":4,"m":5,"b":9},
+  {"id":"I","nama":"Pengembangan antarmuka frontend","pred":"E","dur":6,"a":5,"m":6,"b":9},
+  {"id":"J","nama":"Integrasi frontend-backend","pred":"F,G,I","dur":4,"a":3,"m":4,"b":6},
+  {"id":"K","nama":"Pengujian fungsional","pred":"H,J","dur":4,"a":3,"m":4,"b":7},
+  {"id":"L","nama":"Dokumentasi & pelatihan pengguna","pred":"C","dur":3,"a":2,"m":3,"b":5},
+  {"id":"M","nama":"User Acceptance Test (UAT)","pred":"K,L","dur":3,"a":2,"m":3,"b":5},
+  {"id":"N","nama":"Deployment & go-live","pred":"M","dur":2,"a":1,"m":2,"b":3}
+ ]}
