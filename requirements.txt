@@ -1,0 +1,8 @@
+streamlit>=1.30
+pandas
+networkx
+plotly
+openpyxl
+matplotlib
+reportlab
+pytest
